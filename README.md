@@ -35,3 +35,21 @@ Book titles, authors and reviews are entered by you; contains no copyrighted boo
 ## Keywords
 
 reading list template, reading tracker, book progress spreadsheet, library loan tracker, book budget excel, yearly reading goal, bilingual spreadsheet, Traditional Chinese English template, Excel template, Google Sheets template, 閱讀清單, 閱讀進度追蹤, 書單模板, 圖書館借閱提醒, 購書預算, 年度閱讀目標, 繁體中文 Excel 模板, 雙語模板
+
+
+## FAQ / 常見問題
+
+**How do I open this in Google Sheets?** Download the .xlsx file, then in Google Sheets use File > Import (or upload to Google Drive and open with Google Sheets).
+**點用 Google Sheets 開啟？** 下載 .xlsx 檔案後，喺 Google Sheets 用「檔案 > 匯入」，或上傳到 Google Drive 以 Google Sheets 開啟。
+
+**Is it bilingual?** Yes — English and Traditional Chinese （繁體中文） side by side.
+**係咪雙語？** 係，英文與繁體中文並列。
+
+**What format is it?** Editable .xlsx spreadsheet, no macros — works in Microsoft Excel and Google Sheets.
+**咩格式？** 可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 或 Google Sheets 開啟。
+
+## More Bilingual Excel & Google Sheets Templates / 更多雙語範本
+
+- [All bilingual template free trials on GitHub](https://github.com/the-little-tools) — 全部雙語範本免費試用
+- [Payhip shop — bilingual Excel & Google Sheets templates](https://payhip.com/Thetoolforyoutouse)
+- [Ko-fi shop — bilingual templates](https://ko-fi.com/effectivetools/shop)
