@@ -1,4 +1,4 @@
-# Bilingual Reading List, Progress & Library Loans Tracker — Trial Version
+# Bilingual Reading List, Progress & Library Loans Tracker — Excel & Google Sheets Template | 雙語閱讀清單與借閱追蹤表範本（試用版）
 
 雙語閱讀清單、進度與借閱到期追蹤模板（試用版）｜繁體中文＋英文 Excel / Google Sheets
 
